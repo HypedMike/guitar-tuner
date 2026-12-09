@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guitar Tuner for Android</title>
+  <meta name="description" content="Free guitar tuner app for Android. Download the latest APK.">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #1f2a44 0%, #0d1117 60%);
+      color: #e6edf3; text-align: center; padding: 24px;
+    }
+    main { max-width: 460px; }
+    .icon { font-size: 72px; line-height: 1; }
+    h1 { font-size: 2.2rem; margin: 16px 0 8px; }
+    p { color: #9da7b3; line-height: 1.5; margin: 0 0 28px; }
+    .btn {
+      display: inline-block; padding: 16px 32px; border-radius: 999px;
+      background: #3ddc84; color: #06220f; font-weight: 700; font-size: 1.1rem;
+      text-decoration: none; transition: transform .15s, box-shadow .15s;
+      box-shadow: 0 6px 24px rgba(61, 220, 132, .3);
+    }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(61, 220, 132, .45); }
+    .btn:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+    small { display: block; margin-top: 20px; color: #6e7781; }
+    a.link { color: #9da7b3; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="icon" aria-hidden="true">🎸</div>
+    <h1>Guitar Tuner</h1>
+    <p>Tune your guitar quickly and accurately. Free Android app.</p>
+    <a class="btn" href="https://github.com/__REPO__/releases/latest/download/guitar-tuner.apk" download>
+      Download for Android
+    </a>
+    <small>
+      Version __TAG__ · APK ·
+      <a class="link" href="https://github.com/__REPO__/releases">all releases</a>
+    </small>
+    <small>You may need to allow “Install unknown apps” in Android settings.</small>
+  </main>
+</body>
+</html>
